@@ -91,3 +91,7 @@ The `page.tsx` consumes this async generator and appends tokens to the assistant
 - **top_k**: Adjust the default in `lib/api.ts` (currently `5`)
 - **File size limit**: Change `50 * 1024 * 1024` in `FileUpload.tsx`
 - **Accepted types**: Edit `ACCEPTED_TYPES` / `ACCEPTED_EXTENSIONS` in `FileUpload.tsx`
+
+
+![App Screenshot](assets/screenshot1.png)
+![App Screenshot](assets/screenshot2.png)
